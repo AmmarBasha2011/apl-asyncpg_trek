@@ -1,0 +1,20 @@
+{
+  "name": "asyncpg_trek",
+  "package": "asyncpg-trek",
+  "version": "1.0.0",
+  "title": "مكتبة asyncpg_trek — مكتبة asyncpg_trek للغة APL للغة APL",
+  "description": "مكتبة asyncpg_trek للغة APL. كلمات عربية للغة APL تلف حزمة asyncpg_trek.",
+  "entry": "asyncpg_trek_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncpg-trek"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncpg_trek"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncpg_trek"
+}
