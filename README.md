@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة asyncpg_trek للغة APL
 
 مكتبة asyncpg_trek للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asyncpg_trek`.
